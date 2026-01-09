@@ -1,0 +1,30 @@
+[
+  {
+    "id": "item_1",
+    "name": "Classic Cheeseburger",
+    "description": "Angus beef patty, cheddar cheese, lettuce, tomato, special sauce.",
+    "price": 14,
+    "currency": "USD",
+    "category": "Burgers",
+    "is_available": true,
+    "image_url": ""
+  },
+  {
+    "id": "item_2",
+    "name": "Truffle Fries",
+    "description": "Crispy fries tossed with truffle oil and parmesan.",
+    "price": 6.99,
+    "currency": "USD",
+    "category": "Sides",
+    "is_available": true
+  },
+  {
+    "id": "item_3",
+    "name": "Vanilla Shake",
+    "description": "Hand-spun vanilla bean milkshake.",
+    "price": 5.99,
+    "currency": "USD",
+    "category": "Drinks",
+    "is_available": false
+  }
+]

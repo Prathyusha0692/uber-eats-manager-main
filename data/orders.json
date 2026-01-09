@@ -1,0 +1,38 @@
+[
+  {
+    "order_id": "ord_001",
+    "customer_name": "Alice M.",
+    "items": [
+      {
+        "item_id": "item_1",
+        "name": "Classic Cheeseburger",
+        "quantity": 2,
+        "special_instructions": "No onions"
+      },
+      {
+        "item_id": "item_2",
+        "name": "Truffle Fries",
+        "quantity": 1
+      }
+    ],
+    "total_amount": 32.97,
+    "currency": "USD",
+    "status": "PREPARING",
+    "created_at": "2025-11-30T22:50:42.862Z"
+  },
+  {
+    "order_id": "ord_002",
+    "customer_name": "Bob D.",
+    "items": [
+      {
+        "item_id": "item_1",
+        "name": "Classic Cheeseburger",
+        "quantity": 1
+      }
+    ],
+    "total_amount": 12.99,
+    "currency": "USD",
+    "status": "CREATED",
+    "created_at": "2025-11-30T23:03:42.862Z"
+  }
+]
